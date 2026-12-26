@@ -71,6 +71,14 @@ app.put("/listings/:id", async (req, res) =>{
 
 })
 
+// delete Route
+app.delete("/listings/:id", async (req, res)=>{
+    let {id} = req.params;
+    let deletedListing = await Listing.findByIdAndDelete(id);
+    console.log(deletedListing);
+    res.redirect("/listings");
+})
+
 app.get("/",(req,res)=>{
     res.send("succes");
 });
