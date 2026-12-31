@@ -120,3 +120,15 @@ body {
 .listing-link {
     text-decoration: none;
 }
+
+
+/* Show Page Image */
+.show-img {
+    width: 100% !important;
+    height: 45vh !important;          
+    max-height: 420px !important;     
+    object-fit: cover !important;     
+    object-position: center !important;
+    border-radius: 1rem !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+}
